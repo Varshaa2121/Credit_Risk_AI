@@ -1,0 +1,46 @@
+{
+    "model": "XGBoost",
+    "threshold": 0.18,
+    "test_records": 6079,
+    "test_metrics": {
+        "Accuracy": 0.6927126172067775,
+        "Balanced Accuracy": 0.7065568799893023,
+        "Precision": 0.3992,
+        "Recall": 0.7316715542521994,
+        "F1 Score": 0.5165631469979296,
+        "ROC-AUC": 0.7821448674132285,
+        "Average Precision": 0.546383946045676,
+        "Brier Score": 0.13742850201748127,
+        "Log Loss": 0.4351932909014521
+    },
+    "baseline_cost": 6820000,
+    "final_model_cost": 3332000,
+    "estimated_cost_reduction": 3488000,
+    "estimated_cost_reduction_pct": 51.14369501466276,
+    "manual_review_rate_pct": 41.125185063332786,
+    "mean_single_prediction_latency_ms": 7.813416666370661,
+    "cost_assumptions": "Hypothetical",
+    "robustness_results": [
+        {
+            "Noise Level (%)": 0.0,
+            "ROC-AUC": 0.7821448674132285,
+            "Recall": 0.7316715542521994,
+            "F1 Score": 0.5165631469979296,
+            "Prediction Changes (%)": 0.0
+        },
+        {
+            "Noise Level (%)": 5.0,
+            "ROC-AUC": 0.7817817192898437,
+            "Recall": 0.7375366568914956,
+            "F1 Score": 0.5173566469529443,
+            "Prediction Changes (%)": 2.5497614739266328
+        },
+        {
+            "Noise Level (%)": 10.0,
+            "ROC-AUC": 0.7803271054194668,
+            "Recall": 0.7346041055718475,
+            "F1 Score": 0.5154320987654321,
+            "Prediction Changes (%)": 3.6848165816746175
+        }
+    ]
+}

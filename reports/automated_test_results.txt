@@ -1,0 +1,27 @@
+[1m============================= test session starts =============================[0m
+platform win32 -- Python 3.12.4, pytest-9.1.1, pluggy-1.6.0 -- C:\Users\Varsha B\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\Varsha B\Documents\credit-risk-ai
+plugins: anyio-4.6.2.post1, dash-2.18.2
+[1mcollecting ... [0mcollected 18 items
+
+tests/test_prediction.py::test_model_loading [32mPASSED[0m[32m                      [  5%][0m
+tests/test_prediction.py::test_decision_threshold [32mPASSED[0m[32m                 [ 11%][0m
+tests/test_prediction.py::test_feature_count [32mPASSED[0m[32m                      [ 16%][0m
+tests/test_prediction.py::test_feature_order [32mPASSED[0m[32m                      [ 22%][0m
+tests/test_prediction.py::test_credit_utilization [32mPASSED[0m[32m                 [ 27%][0m
+tests/test_prediction.py::test_average_payment [32mPASSED[0m[32m                    [ 33%][0m
+tests/test_prediction.py::test_delayed_months [32mPASSED[0m[32m                     [ 38%][0m
+tests/test_prediction.py::test_probability_range [32mPASSED[0m[32m                  [ 44%][0m
+tests/test_prediction.py::test_prediction_consistency [32mPASSED[0m[32m             [ 50%][0m
+tests/test_prediction.py::test_reference_prediction [32mPASSED[0m[32m               [ 55%][0m
+tests/test_prediction.py::test_batch_prediction [32mPASSED[0m[32m                   [ 61%][0m
+tests/test_prediction.py::test_invalid_credit_limit [32mPASSED[0m[32m               [ 66%][0m
+tests/test_prediction.py::test_invalid_repayment_status [32mPASSED[0m[32m           [ 72%][0m
+tests/test_prediction.py::test_negative_payment [32mPASSED[0m[32m                   [ 77%][0m
+tests/test_prediction.py::test_missing_feature [32mPASSED[0m[32m                    [ 83%][0m
+tests/test_prediction.py::test_missing_value [32mPASSED[0m[32m                      [ 88%][0m
+tests/test_prediction.py::test_infinite_value [32mPASSED[0m[32m                     [ 94%][0m
+tests/test_prediction.py::test_negative_bill_allowed [32mPASSED[0m[32m              [100%][0m
+
+[32m============================= [32m[1m18 passed[0m[32m in 3.71s[0m[32m ==============================[0m

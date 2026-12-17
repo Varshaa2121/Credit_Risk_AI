@@ -1,0 +1,9 @@
+Business Metric,Value
+False Positive Cost,"NT$1,502,000"
+False Negative Cost,"NT$1,830,000"
+Baseline Business Cost,"NT$6,820,000"
+Final Model Business Cost,"NT$3,332,000"
+Estimated Cost Reduction,"NT$3,488,000"
+Estimated Cost Reduction (%),51.14%
+Customers Flagged,"2,500"
+Manual Review Rate (%),41.13%
